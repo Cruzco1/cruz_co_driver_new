@@ -1,0 +1,118 @@
+# Flutter/Dart/Pub related
+.dart_tool/
+.packages
+.pub-cache/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.melos_tool/
+coverage/
+generated_plugin_registrant.dart
+android/local.properties
+
+# Android related
+android/.gradle/
+android/captures/
+android/app/build/
+android/app/.cxx/*
+*.keystore
+
+# iOS/macOS related
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Flutter/Debug.xcconfig
+ios/Flutter/Release.xcconfig
+ios/Runner.xcworkspace/
+ios/Pods/
+ios/build/
+ios/Podfile
+macos/Flutter/Flutter.framework
+macos/Flutter/Flutter.podspec
+macos/Pods/
+macos/build/
+*.xcworkspace
+*.xcuserstate
+*.xcuserdatad
+*.lock
+
+# Web related
+web/.dart_tool/
+web/build/
+
+# Linux related
+linux/build/
+linux/CMakeFiles/
+linux/flutter/ephemeral/
+
+# Windows related
+windows/build/
+windows/flutter/ephemeral/
+
+# Fuchsia related
+.fuchsia/
+
+# IntelliJ / Android Studio / VS Code
+.idea/
+.vscode/
+*.iml
+**/GeneratedPluginRegistrant.java
+
+# Crashlytics / Firebase
+firebase_app_id_file.json
+google-services.json
+ios/Runner/GoogleService-Info.plist
+
+# Others
+*.log
+*.lock
+pubspec.lock
+*.tmp
+*.temp
+
+# OS generated
+.DS_Store
+Thumbs.db
+
+# Avoid pushing app bundles or release binaries
+*.apk
+*.ipa
+*.app
+*.exe
+*.aab
+
+# Don't include your environment or secrets
+.env
+.env.*
+
+# Node.js (if used)
+node_modules/
+dist/
+
+# Compiled Java class files
+*.class
+
+# Compiled Python bytecode
+*.py[cod]
+
+# Java / Maven
+*.jar
+target/
+
+# JetBrains IDE
+.idea/
+
+# Unit test reports
+TEST*.xml
+
+# Applications
+*.app
+*.exe
+*.war
+
+# Large media files
+*.mp4
+*.tiff
+*.avi
+*.flv
+*.mov
+*.wmv
